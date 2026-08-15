@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["7LFW86DBAN.com.fami.nfcfocus"],
+        "components": [
+          {
+            "/": "/t/*",
+            "comment": "Tags nfcfocus : /t/<identifiant du tag>"
+          }
+        ]
+      }
+    ]
+  }
+}
